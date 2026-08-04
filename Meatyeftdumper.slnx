@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Meatyeftdumper/Meatyeftdumper.vcxproj" Id="143f66b1-3ac0-44a9-90df-b7e620a9691a" />
+</Solution>

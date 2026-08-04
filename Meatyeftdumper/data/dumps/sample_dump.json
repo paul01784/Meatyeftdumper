@@ -1,0 +1,31 @@
+{
+  "createdBy": "sample",
+  "classes": [
+    {
+      "namespace": "EFT",
+      "name": "Player",
+      "fullName": "EFT.Player",
+      "fields": [
+        { "name": "MovementContext", "type": "EFT.MovementContext", "offset": "0x40" },
+        { "name": "HealthController", "type": "EFT.HealthController", "offset": "0x80" },
+        { "name": "Profile", "type": "EFT.Profile", "offset": "0x5A8" }
+      ],
+      "methods": [
+        { "name": "Update", "returnType": "void", "signature": "void Update()", "address": "0x140123456" },
+        { "name": "OnDestroy", "returnType": "void", "signature": "void OnDestroy()", "address": "0x140123999" }
+      ]
+    },
+    {
+      "namespace": "EFT.InventoryLogic",
+      "name": "Item",
+      "fullName": "EFT.InventoryLogic.Item",
+      "fields": [
+        { "name": "Template", "type": "ItemTemplate", "offset": "0x40" },
+        { "name": "StackObjectsCount", "type": "int", "offset": "0x64" }
+      ],
+      "methods": [
+        { "name": "Clone", "returnType": "Item", "signature": "Item Clone()", "address": "0x140220000" }
+      ]
+    }
+  ]
+}

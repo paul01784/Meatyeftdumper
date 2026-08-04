@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{143f66b1-3ac0-44a9-90df-b7e620a9691a}</ProjectGuid>
+    <RootNamespace>Meatyeftdumper</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>NotSet</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LibraryPath>libs;$(LibraryPath)</LibraryPath>
+    <IncludePath>assets;assets\imgui-1.92.8\backends;assets\imgui-1.92.8;$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <DebugInformationFormat>None</DebugInformationFormat>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="app\Application.cpp" />
+    <ClCompile Include="app\AppState.cpp" />
+    <ClCompile Include="assets\imgui-1.92.8\backends\imgui_impl_dx9.cpp" />
+    <ClCompile Include="assets\imgui-1.92.8\backends\imgui_impl_win32.cpp" />
+    <ClCompile Include="assets\imgui-1.92.8\imgui.cpp" />
+    <ClCompile Include="assets\imgui-1.92.8\imgui_demo.cpp" />
+    <ClCompile Include="assets\imgui-1.92.8\imgui_draw.cpp" />
+    <ClCompile Include="assets\imgui-1.92.8\imgui_tables.cpp" />
+    <ClCompile Include="assets\imgui-1.92.8\imgui_widgets.cpp" />
+    <ClCompile Include="assets\imgui-1.92.8\misc\cpp\imgui_stdlib.cpp" />
+    <ClCompile Include="core\FileUtils.cpp" />
+    <ClCompile Include="data\DumpJson.cpp" />
+    <ClCompile Include="data\Settings.cpp" />
+    <ClCompile Include="dumper\DumpService.cpp" />
+    <ClCompile Include="dumper\Il2CppMetadataDumper.cpp" />
+    <ClCompile Include="export\SdkExporter.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Memory\Memory.cpp" />
+    <ClCompile Include="ui\AppUi.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="app\Application.h" />
+    <ClInclude Include="app\AppState.h" />
+    <ClInclude Include="assets\imgui-1.92.8\backends\imgui_impl_dx9.h" />
+    <ClInclude Include="assets\imgui-1.92.8\backends\imgui_impl_win32.h" />
+    <ClInclude Include="assets\imgui-1.92.8\imconfig.h" />
+    <ClInclude Include="assets\imgui-1.92.8\imgui.h" />
+    <ClInclude Include="assets\imgui-1.92.8\imgui_internal.h" />
+    <ClInclude Include="assets\imgui-1.92.8\imstb_rectpack.h" />
+    <ClInclude Include="assets\imgui-1.92.8\imstb_textedit.h" />
+    <ClInclude Include="assets\imgui-1.92.8\misc\cpp\imgui_stdlib.h" />
+    <ClInclude Include="assets\imgui-1.92.8\misc\single_file\imgui_single_file.h" />
+    <ClInclude Include="assets\nlohmann\adl_serializer.hpp" />
+    <ClInclude Include="assets\nlohmann\byte_container_with_subtype.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\abi_macros.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\conversions\from_json.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\conversions\to_chars.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\conversions\to_json.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\exceptions.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\hash.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\input\binary_reader.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\input\input_adapters.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\input\json_sax.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\input\lexer.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\input\parser.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\input\position_t.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\iterators\internal_iterator.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\iterators\iteration_proxy.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\iterators\iterator_traits.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\iterators\iter_impl.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\iterators\json_reverse_iterator.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\iterators\primitive_iterator.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\json_custom_base_class.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\json_pointer.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\json_ref.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\macro_scope.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\macro_unscope.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\meta\call_std\begin.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\meta\call_std\end.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\meta\cpp_future.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\meta\detected.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\meta\identity_tag.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\meta\is_sax.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\meta\std_fs.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\meta\type_traits.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\meta\void_t.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\output\binary_writer.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\output\output_adapters.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\output\serializer.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\string_concat.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\string_escape.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\string_utils.hpp" />
+    <ClInclude Include="assets\nlohmann\detail\value_t.hpp" />
+    <ClInclude Include="assets\nlohmann\json.hpp" />
+    <ClInclude Include="assets\nlohmann\json_fwd.hpp" />
+    <ClInclude Include="assets\nlohmann\ordered_map.hpp" />
+    <ClInclude Include="assets\nlohmann\thirdparty\hedley\hedley.hpp" />
+    <ClInclude Include="assets\nlohmann\thirdparty\hedley\hedley_undef.hpp" />
+    <ClInclude Include="core\FileUtils.h" />
+    <ClInclude Include="data\DumpJson.h" />
+    <ClInclude Include="data\Settings.h" />
+    <ClInclude Include="dumper\DumpService.h" />
+    <ClInclude Include="dumper\Il2CppDumpConfig.h" />
+    <ClInclude Include="dumper\Il2CppDumpTypes.h" />
+    <ClInclude Include="dumper\Il2CppMemoryReader.h" />
+    <ClInclude Include="dumper\Il2CppMetadataDumper.h" />
+    <ClInclude Include="export\SdkExporter.h" />
+    <ClInclude Include="libs\leechcore.h" />
+    <ClInclude Include="libs\vmmdll.h" />
+    <ClInclude Include="Memory\Memory.h" />
+    <ClInclude Include="Memory\structs.h" />
+    <ClInclude Include="ui\AppUi.h" />
+    <ClInclude Include="ui\Icons.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="libs\info.db" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="libs\leechcore.lib" />
+    <Library Include="libs\vmm.lib" />
+  </ItemGroup>
+  <ItemGroup>
+    <Font Include="assets\fonts\fa-solid-900.ttf" />
+    <Font Include="assets\imgui-1.92.8\misc\fonts\Cousine-Regular.ttf" />
+    <Font Include="assets\imgui-1.92.8\misc\fonts\DroidSans.ttf" />
+    <Font Include="assets\imgui-1.92.8\misc\fonts\Karla-Regular.ttf" />
+    <Font Include="assets\imgui-1.92.8\misc\fonts\ProggyClean.ttf" />
+    <Font Include="assets\imgui-1.92.8\misc\fonts\ProggyTiny.ttf" />
+    <Font Include="assets\imgui-1.92.8\misc\fonts\Roboto-Medium.ttf" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
