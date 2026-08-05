@@ -11,6 +11,12 @@ The current configuration targets:
 > [!IMPORTANT]
 > Use this project only on systems and software that you own or are explicitly authorised to inspect. You are responsible for complying with applicable laws, licences, terms of service, and platform rules. This project is not affiliated with or endorsed by Battlestate Games, the Escape from Tarkov developers, MemProcFS, LeechCore, or Dear ImGui.
 
+## Community 
+
+You can join the Meaty Community on discord for help, suggestions etc
+
+https://discord.gg/p4pAHJxb3u
+
 ## Features
 
 - Reads target memory through the MemProcFS/VMM and LeechCore APIs.
